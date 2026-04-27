@@ -1,0 +1,99 @@
+﻿
+> sportshield@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.35
+
+   Creating an optimized production build ...
+node.exe : <w> [webpack.cache.PackFileCacheStrategy] Skipped not serializable cache item 
+'Compilation/modules|D:\Solution Challenge Project\sportshield\node_modules\next\dist\build\webpack\loaders\css-loader\
+src\index.js??ruleSet[1].rules[14].oneOf[12].use[2]!D:\Solution Challenge Project\sportshield\node_modules\next\dist\bu
+ild\webpack\loaders\postcss-loader\src\index.js??ruleSet[1].rules[14].oneOf[12].use[3]!D:\Solution Challenge 
+Project\sportshield\app\globals.css': No serializer registered for PostCSSSyntaxError
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<w> [webpack.ca...tCSSSyntaxError:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<w> while serializing webpack/lib/cache/PackFileCacheStrategy.PackContentItems -> webpack/lib/NormalModule -> 
+webpack/lib/ModuleBuildError -> PostCSSSyntaxError
+Failed to compile.
+
+./app/globals.css:2:1
+Syntax error: D:\Solution Challenge Project\sportshield\app\globals.css The `outline-ring/50` class does not exist. If 
+`outline-ring/50` is a custom class, make sure it is defined within a `@layer` directive.
+
+ [90m 1 | [39m
+[1m[31m>[39m[22m[90m 2 | [39m[36m@tailwind[39m base[33m;[39m
+ [90m   | [39m[1m[31m^[39m[22m
+ [90m 3 | [39m[36m@tailwind[39m components[33m;[39m
+ [90m 4 | [39m[36m@tailwind[39m utilities[33m;[39m
+
+./app/globals.css
+Syntax error: D:\Solution Challenge Project\sportshield\app\globals.css The `outline-ring/50` class does not exist. If 
+`outline-ring/50` is a custom class, make sure it is defined within a `@layer` directive. (2:1)
+
+ [90m 1 | [39m
+[1m[31m>[39m[22m[90m 2 | [39m[36m@tailwind[39m base[33m;[39m
+ [90m   | [39m[1m[31m^[39m[22m
+ [90m 3 | [39m[36m@tailwind[39m components[33m;[39m
+ [90m 4 | [39m[36m@tailwind[39m utilities[33m;[39m
+
+    at tryRunOrWebpackError (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:312989)
+    at __webpack_require_module__ (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:131165)
+    at __nested_webpack_require_153728__ (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:130607)
+    at D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:131454
+    at symbolIterator (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\neo-async\async.js:1:14444)
+    at done (D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\neo-async\async.js:1:14824)
+    at Hook.eval [as callAsync] (eval at create (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:13:28858), <anonymous>:15:1)
+    at Hook.CALL_ASYNC_DELEGATE [as _callAsync] (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:13:26012)
+    at D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:130328
+    at symbolIterator (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\neo-async\async.js:1:14402)
+-- inner error --
+Syntax error: D:\Solution Challenge Project\sportshield\app\globals.css The `outline-ring/50` class does not exist. If 
+`outline-ring/50` is a custom class, make sure it is defined within a `@layer` directive. (2:1)
+
+ [90m 1 | [39m
+[1m[31m>[39m[22m[90m 2 | [39m[36m@tailwind[39m base[33m;[39m
+ [90m   | [39m[1m[31m^[39m[22m
+ [90m 3 | [39m[36m@tailwind[39m components[33m;[39m
+ [90m 4 | [39m[36m@tailwind[39m utilities[33m;[39m
+
+    at Object.<anonymous> (D:\Solution Challenge Project\sportshield\node_modules\next\dist\build\webpack\loaders\css-l
+oader\src\index.js??ruleSet[1].rules[14].oneOf[12].use[2]!D:\Solution Challenge Project\sportshield\node_modules\next\d
+ist\build\webpack\loaders\postcss-loader\src\index.js??ruleSet[1].rules[14].oneOf[12].use[3]!D:\Solution Challenge 
+Project\sportshield\app\globals.css:1:7)
+    at D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:922493
+    at Hook.eval [as call] (eval at create (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:13:28636), <anonymous>:7:1)
+    at Hook.CALL_DELEGATE [as _call] (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:13:25906)
+    at D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:131198
+    at tryRunOrWebpackError (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:312943)
+    at __webpack_require_module__ (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:131165)
+    at __nested_webpack_require_153728__ (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:130607)
+    at D:\Solution Challenge Project\sportshield\node_modules\next\dist\compiled\webpack\bundle5.js:28:131454
+    at symbolIterator (D:\Solution Challenge 
+Project\sportshield\node_modules\next\dist\compiled\neo-async\async.js:1:14444)
+
+Generated code for D:\Solution Challenge Project\sportshield\node_modules\next\dist\build\webpack\loaders\css-loader\sr
+c\index.js??ruleSet[1].rules[14].oneOf[12].use[2]!D:\Solution Challenge Project\sportshield\node_modules\next\dist\buil
+d\webpack\loaders\postcss-loader\src\index.js??ruleSet[1].rules[14].oneOf[12].use[3]!D:\Solution Challenge 
+Project\sportshield\app\globals.css
+
+Import trace for requested module:
+./app/globals.css
+
+
+> Build failed because of webpack errors
